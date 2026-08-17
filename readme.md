@@ -1,3 +1,5 @@
+
+
 # The Framework to Study Collectivity of Active Sites for Cluster Catalysis
 
 This repository provides a computational framework to investigate the **collectivity of active sites** in cluster-based catalysis. It integrates several modules for modeling, simulation, and analysis of catalytic behavior using machine learning potentials and atomistic simulations.
@@ -50,7 +52,7 @@ To train the model and handle uncertain or poorly predicted structures:
 
 ```python
 python3 train_forces.py # Handle uncertain regions in the configuration space
-python3 get_atoms # Identify structures with poor predictive accuracy
+python3 get_atom.py # Identify structures with poor predictive accuracy
 ```
 
 #### ✅ Searching metastable structures under *operational* conditions
@@ -192,5 +194,5 @@ We sincerely thank **Prof. Bin Jiang** and **Dr. Yaolong Zhang** for providing t
 5. Liu, J.-X.; Su, Y.; Filot, I. A. W.; Hensen, E. J. M. A Linear Scaling Relation for CO Oxidation on CeO2-Supported Pd. *J. Am. Chem. Soc.* **2018**, 140 (13), 4580-4587. 
 6. Lindgren, P.; Kastlunger, G.; Peterson, A. A. Scaled and Dynamic Optimizations of Nudged Elastic Bands. *J. Chem. Theory Comput.* **2019**, 15 (11), 5787-5793.
 7. Kolsbjerg, E. L.; Groves, M. N.; Hammer, B. An automated nudged elastic band method. *J. Chem. Phys.* **2016**, 145 (9), 094107. 
-8. Filot, I. A. W.; van Santen, R. A.; Hensen, E. J. M. The Optimally Performing Fischer–Tropsch Catalyst. *Angew. Chem. Int. Ed.* **2014**, 53 (47), 12746-12750.
-9. Ouyang, R.; Curtarolo, S.; Ahmetcik, E.; Scheffler, M.; Ghiringhelli, L. M. SISSO: A compressed-sensing method for identifying the best low-dimensional descriptor in an immensity of offered candidates. *Phys. Rev. Mater.* **2018**, 2 (8), 083802. 
+8. Filot, I. A. W.; van Santen, R. A.; Hensen, E. J. M. The Optimally Performing Fischer–Tropsch Catalyst. *Angew. Chem. Int. Ed.* **2014**, 53 (47), 12746-12750.
+9. Ouyang, R.; Curtarolo, S.; Ahmetcik, E.; Scheffler, M.; Ghiringhelli, L. M. SISSO: A compressed-sensing method for identifying the best low-dimensional descriptor in an immensity of offered candidates. *Phys. Rev. Mater.* **2018**, 2 (8), 083802.
